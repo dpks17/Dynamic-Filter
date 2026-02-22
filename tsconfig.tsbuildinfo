@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/mockserver.ts","./src/components/filters/filterbuilder.tsx","./src/components/filters/filterrow.tsx","./src/components/table/datatable.tsx","./src/config/fieldconfig.ts","./src/data/employees.ts","./src/hooks/usefilters.ts","./src/types/filter.ts","./src/utils/filterengine.ts"],"version":"5.9.3"}

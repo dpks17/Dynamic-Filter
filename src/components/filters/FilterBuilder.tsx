@@ -3,7 +3,6 @@ import { Button, Stack } from '@mui/material'
 import { v4 as uuid } from 'uuid'
 import { FilterCondition } from '../../types/filter'
 import FilterRow from './FilterRow'
-import React from 'react'
 
 export default function FilterBuilder({ onChange }: { onChange: (f: FilterCondition[]) => void }) {
   const [rows, setRows] = useState<FilterCondition[]>([])
